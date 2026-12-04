@@ -2,7 +2,7 @@
 
 Bengaluru hybrid-work commute copilot for the Outer Ring Road / Whitefield / Electronic City
 corridor. Combines multimodal GTFS routing, ML runtime prediction, policy-grounded RAG, and a
-LangGraph agent — built as a portfolio project for MoveInSync's AI/ML Engineer internship.
+LangGraph agent.
 
 ## Architecture
 
